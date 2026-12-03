@@ -620,10 +620,22 @@
 		(uuid "7bc347e6-0a5c-412a-8fa0-c840d3625223")
 	)
 	(junction
+		(at 204.47 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c4da90b-33f7-4037-96c5-6f641fc3a3c7")
+	)
+	(junction
 		(at 170.18 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7d52a9e3-3616-461c-8f68-79f8516a5ec2")
+	)
+	(junction
+		(at 182.88 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82855d83-94c7-4a79-b33c-7f3ef412357b")
 	)
 	(junction
 		(at 149.86 101.6)
@@ -674,10 +686,22 @@
 		(uuid "c9cd091b-79ad-469d-b243-c2de8cf6ba80")
 	)
 	(junction
+		(at 190.5 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cac04541-d3ac-46ff-a2f2-204659bede08")
+	)
+	(junction
 		(at 60.96 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d749aa2c-87ea-47be-9481-2abb46df52f2")
+	)
+	(junction
+		(at 212.09 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "decb0816-3688-4664-9bb6-c04746f8ae98")
 	)
 	(junction
 		(at 162.56 83.82)
@@ -714,6 +738,16 @@
 			(type default)
 		)
 		(uuid "13fa53d5-4f6b-4fea-ab39-a1f9a4e29f2b")
+	)
+	(wire
+		(pts
+			(xy 204.47 83.82) (xy 204.47 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16c677b8-4c59-4080-94e1-1dc6648198b1")
 	)
 	(wire
 		(pts
@@ -797,6 +831,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 135.89) (xy 207.01 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2691b780-8a5c-4af2-857d-cb96510dede5")
+	)
+	(wire
+		(pts
 			(xy 106.68 135.89) (xy 109.22 135.89)
 		)
 		(stroke
@@ -804,6 +848,16 @@
 			(type default)
 		)
 		(uuid "272e4d5c-77d9-4f34-990f-a854e7006bfe")
+	)
+	(wire
+		(pts
+			(xy 204.47 125.73) (xy 204.47 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a2067f7-b8e1-458b-bc7a-f28b76ff5b22")
 	)
 	(wire
 		(pts
@@ -954,6 +1008,16 @@
 			(type default)
 		)
 		(uuid "75c1d564-52c5-4a0e-bb4b-d01e4526bbe4")
+	)
+	(wire
+		(pts
+			(xy 204.47 101.6) (xy 204.47 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7623fa26-21d6-4d32-bc95-7cead491107d")
 	)
 	(wire
 		(pts
@@ -1137,6 +1201,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 135.89) (xy 212.09 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be81295f-08bd-400b-84bc-33efad298dcf")
+	)
+	(wire
+		(pts
 			(xy 80.01 135.89) (xy 82.55 135.89)
 		)
 		(stroke
@@ -1144,6 +1218,16 @@
 			(type default)
 		)
 		(uuid "cac9780f-acd3-4594-8992-0146724e2fac")
+	)
+	(wire
+		(pts
+			(xy 212.09 91.44) (xy 212.09 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc129e03-7dec-4b8f-b6e5-6238f6f36f21")
 	)
 	(wire
 		(pts
@@ -1187,6 +1271,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 101.6) (xy 212.09 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfdab0de-807b-48b3-8b36-85dd952969f8")
+	)
+	(wire
+		(pts
 			(xy 80.01 83.82) (xy 80.01 101.6)
 		)
 		(stroke
@@ -1194,6 +1288,16 @@
 			(type default)
 		)
 		(uuid "e052e67c-101a-49cc-8bb4-2860a1be136d")
+	)
+	(wire
+		(pts
+			(xy 182.88 83.82) (xy 204.47 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3e8aab1-f767-457c-895e-6df7cf0fe71e")
 	)
 	(wire
 		(pts
@@ -1247,6 +1351,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 91.44) (xy 190.5 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9d3b11b-6106-409e-9ba8-2cfe573a5c05")
+	)
+	(wire
+		(pts
 			(xy 182.88 101.6) (xy 182.88 118.11)
 		)
 		(stroke
@@ -1294,6 +1408,86 @@
 			(justify right bottom)
 		)
 		(uuid "f8800fd8-9f37-4b52-9287-2d90520ed9f5")
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 208.28 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0450ce25-11c1-44d6-be0e-d3dcdc8c42eb")
+		(property "Reference" "C8"
+			(at 207.391 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1uF"
+			(at 207.391 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 212.09 100.6348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 208.28 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "aafcaec8-ec84-4eb8-ab6b-a0af1434ff15")
+		)
+		(pin "1"
+			(uuid "e0b7992c-4d38-4823-99f7-596ffb808f96")
+		)
+		(instances
+			(project "Right_Ebox"
+				(path "/ba355741-d52e-409d-adad-03ece381f501"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:Fuse")
@@ -1618,6 +1812,88 @@
 			(project "Right_Ebox"
 				(path "/ba355741-d52e-409d-adad-03ece381f501"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 204.47 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43ab1071-2e82-4059-a8d6-c436c325b312")
+		(property "Reference" "F7"
+			(at 207.01 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 207.01 123.1899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EBOX_FOOTPRINTS:FUSE"
+			(at 202.692 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7215562-ac8d-4e77-8c94-09041efd7bd3")
+		)
+		(pin "2"
+			(uuid "24b0a8e1-b5a4-42f0-804e-b536d5e8b905")
+		)
+		(instances
+			(project "Right_Ebox"
+				(path "/ba355741-d52e-409d-adad-03ece381f501"
+					(reference "F7")
 					(unit 1)
 				)
 			)
@@ -2106,6 +2382,88 @@
 			(project "Right_Ebox"
 				(path "/ba355741-d52e-409d-adad-03ece381f501"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 209.55 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7dfc462f-8d11-43be-8643-32f4ea99e78e")
+		(property "Reference" "J8"
+			(at 212.09 139.6999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 212.09 142.2399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EBOX_FOOTPRINTS:SPARMAX_CONN"
+			(at 209.55 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 209.55 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c3ff63f-b8ff-4574-bca1-5f26cd4df869")
+		)
+		(pin "2"
+			(uuid "f06f176e-42f8-4d9a-ab8b-37165d775939")
+		)
+		(instances
+			(project "Right_Ebox"
+				(path "/ba355741-d52e-409d-adad-03ece381f501"
+					(reference "J8")
 					(unit 1)
 				)
 			)
